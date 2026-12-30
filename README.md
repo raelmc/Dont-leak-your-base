@@ -70,7 +70,7 @@ Licensed under [Rael Custom Non-Commercial License v2.0](LICENSE.md)
 
 </details>
 
-## 🤖 AI Disclaimer
+## :sparkles: AI Disclaimer
 
 **Contains AI-generated code and text**
 
