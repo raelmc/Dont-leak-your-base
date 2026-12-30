@@ -1,1 +1,11 @@
-{"hideBedrock":true,"hideOres":true,"hideStones":true,"hideGravel":true,"dirtAsStone":true,"hideWaterColor":true,"hideGrassColor":true,"hideFoliageColor":true,"newOres":{"hideCinnabarSulfur":true}}
+{
+  "hideBedrock": true,
+  "hideOres": true,
+  "hideStones": true,
+  "hideGravel": true,
+  "dirtAsStone": true,
+  "hideWaterColor": true,
+  "hideGrassColor": true,
+  "hideFoliageColor": true,
+  "newOres": {"hideCinnabarSulfur": true}
+}
