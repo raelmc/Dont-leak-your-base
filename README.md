@@ -1,9 +1,26 @@
+<div align="center">
+
+<img src="pack.png" alt="Don't leak your base! logo" width="200">
+
+# Don't leak your base!
+
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/kQAFYr7D?logo=modrinth&label=downloads&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Modrinth Followers](https://img.shields.io/modrinth/followers/kQAFYr7D?logo=modrinth&label=followers&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/kQAFYr7D?logo=modrinth&label=minecraft&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base/versions)
+
+[![View on Modrinth](https://img.shields.io/badge/View%20on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Join our Discord](https://img.shields.io/badge/Join%20our-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/SnV4ZVjaQJ)
+
+</div>
+
+---
+
 # Overview
 
 A single screenshot or video of your secret base can be enough to leak its coordinates.  
 This pack removes visual patterns (such as bedrock and block rotation) that base finders use to exploit coordinates.
 
-All features can be toggled in the [Ressource Pack Opts](https://modrinth.com/mod/respackopts) menu if installed.
+All features can be toggled in the [Resource Pack Options](https://modrinth.com/mod/respackopts) menu if installed.
 
 Especially useful for content creators and streamers. 
 
@@ -23,8 +40,6 @@ Especially useful for content creators and streamers.
 - Includes three presets: Default, Minimal, and Everything.
 - Includes translations in 21 languages.
 
-
-
 ### How do these exploits work?
 
 More information about the exploits patched by this pack:
@@ -34,7 +49,7 @@ More information about the exploits patched by this pack:
 
 If you notice any missing patches or features, please report them on our Discord server.
 
-## Dependecis
+## Dependencies
 
 All dependencies are optional, but required for the full experience.
 - [Resource Pack Options](https://modrinth.com/mod/respackopts) provides the in-game configuration menu for the pack.
@@ -45,12 +60,18 @@ All dependencies are optional, but required for the full experience.
 <details>
 <summary> 📜 License</summary>
 
-Licensed under [Rael Custom Non-Commercial License v1.0](https://raw.githubusercontent.com/raelmcdev/Rael-License/refs/heads/main/RCNCL%20V1.0.md)
+Licensed under [Rael Custom Non-Commercial License v2.0](LICENSE.md)
 
 
-✔ Free to use in worlds, servers, and modpacks  
-✔ Credit required (including videos: link to the Modrinth download page in the description)  
-✔ Redistribution of this project requires explicit permission from Rael  
-✔ Redistributed versions must use the same license  
+✔ Free for personal, non-commercial use, including videos and free, non-monetized servers  
+✔ Credit appreciated in videos, required for forks and modified versions  
+✔ Modified versions may be redistributed under the license terms, unmodified copies may not  
+✔ Forks may keep this license, a different license requires explicit permission from Rael  
 
 </details>
+
+## :sparkles: AI Disclaimer
+
+**Contains AI-generated code and text**
+
+As of Update 1.3, I used AI to speed up repetitive tasks by copying and adapting existing JSON files for other blocks. I designed the pack’s original structure and all textures myself. The translations were also AI-generated.

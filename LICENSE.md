@@ -114,11 +114,9 @@ Using, modifying or forking the Project does not transfer ownership of the origi
 
 GitHub: https://github.com/raelmc  
 Discord: raelmc  
-Discord Server: https://discord.gg/pdwbVCqjPQ
+Discord Server: https://discord.gg/SnV4ZVjaQJ
 
 For commercial use, special licensing arrangements or other exceptions, contact Rael.
-
-
 
 ❤️ Thank you for respecting the license and supporting the original Project.
 
