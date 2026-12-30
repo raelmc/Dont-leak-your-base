@@ -1,0 +1,14 @@
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "岩盤を隠す",
+  "rpo.dlyb.hideOres": "鉱石を隠す",
+  "rpo.dlyb.hideStones": "石類を隠す",
+  "rpo.dlyb.hideGravel": "砂利を隠す",
+  "rpo.dlyb.dirtAsStone": "土を隠す",
+  "rpo.dlyb.hideWaterColor": "水の色を隠す",
+  "rpo.dlyb.hideGrassColor": "草の色を隠す",
+  "rpo.dlyb.hideFoliageColor": "葉の色を隠す",
+  "rpo.dlyb.Preset.default": "デフォルト",
+  "rpo.dlyb.Preset.minimal": "最小限",
+  "rpo.dlyb.Preset.everything": "すべて"
+}

@@ -1,0 +1,14 @@
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Masquer la bedrock",
+  "rpo.dlyb.hideOres": "Masquer les minerais",
+  "rpo.dlyb.hideStones": "Masquer les pierres",
+  "rpo.dlyb.hideGravel": "Masquer le gravier",
+  "rpo.dlyb.dirtAsStone": "Masquer la terre",
+  "rpo.dlyb.hideWaterColor": "Masquer la couleur de l’eau",
+  "rpo.dlyb.hideGrassColor": "Masquer la couleur de l’herbe",
+  "rpo.dlyb.hideFoliageColor": "Masquer la couleur du feuillage",
+  "rpo.dlyb.Preset.default": "Par défaut",
+  "rpo.dlyb.Preset.minimal": "Minimal",
+  "rpo.dlyb.Preset.everything": "Tout"
+}

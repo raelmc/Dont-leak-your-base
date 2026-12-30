@@ -1,0 +1,14 @@
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Скрий основната скала",
+  "rpo.dlyb.hideOres": "Скрий рудите",
+  "rpo.dlyb.hideStones": "Скрий камъните",
+  "rpo.dlyb.hideGravel": "Скрий чакъла",
+  "rpo.dlyb.dirtAsStone": "Скрий пръстта",
+  "rpo.dlyb.hideWaterColor": "Скрий цвета на водата",
+  "rpo.dlyb.hideGrassColor": "Скрий цвета на тревата",
+  "rpo.dlyb.hideFoliageColor": "Скрий цвета на листата",
+  "rpo.dlyb.Preset.default": "По подразбиране",
+  "rpo.dlyb.Preset.minimal": "Минимално",
+  "rpo.dlyb.Preset.everything": "Всичко"
+}

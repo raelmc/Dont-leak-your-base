@@ -1,0 +1,10 @@
+{
+  "hideBedrock": true,
+  "hideOres": true,
+  "hideStones": true,
+  "hideGravel": false,
+  "dirtAsStone": false,
+  "hideWaterColor": true,
+  "hideGrassColor": true,
+  "hideFoliageColor": false
+}

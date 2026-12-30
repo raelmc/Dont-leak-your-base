@@ -1,0 +1,14 @@
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Скрыть бедрок",
+  "rpo.dlyb.hideOres": "Скрыть руды",
+  "rpo.dlyb.hideStones": "Скрыть горные породы",
+  "rpo.dlyb.hideGravel": "Скрыть гравий",
+  "rpo.dlyb.dirtAsStone": "Скрыть землю",
+  "rpo.dlyb.hideWaterColor": "Скрыть цвет воды",
+  "rpo.dlyb.hideGrassColor": "Скрыть цвет травы",
+  "rpo.dlyb.hideFoliageColor": "Скрыть цвет листвы",
+  "rpo.dlyb.Preset.default": "По умолчанию",
+  "rpo.dlyb.Preset.minimal": "Минимум",
+  "rpo.dlyb.Preset.everything": "Всё"
+}
