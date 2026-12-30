@@ -20,7 +20,7 @@
 A single screenshot or video of your secret base can be enough to leak its coordinates.  
 This pack removes visual patterns (such as bedrock and block rotation) that base finders use to exploit coordinates.
 
-All features can be toggled in the [Ressource Pack Opts](https://modrinth.com/mod/respackopts) menu if installed.
+All features can be toggled in the [Resource Pack Options](https://modrinth.com/mod/respackopts) menu if installed.
 
 Especially useful for content creators and streamers. 
 
@@ -49,7 +49,7 @@ More information about the exploits patched by this pack:
 
 If you notice any missing patches or features, please report them on our Discord server.
 
-## Dependecis
+## Dependencies
 
 All dependencies are optional, but required for the full experience.
 - [Resource Pack Options](https://modrinth.com/mod/respackopts) provides the in-game configuration menu for the pack.
@@ -60,13 +60,13 @@ All dependencies are optional, but required for the full experience.
 <details>
 <summary> 📜 License</summary>
 
-Licensed under [Rael Custom Non-Commercial License v1.0](https://raw.githubusercontent.com/raelmcdev/Rael-License/refs/heads/main/RCNCL%20V1.0.md)
+Licensed under [Rael Custom Non-Commercial License v2.0](LICENSE.md)
 
 
-✔ Free to use in worlds, servers, and modpacks  
-✔ Credit required (including videos: link to the Modrinth download page in the description)  
-✔ Redistribution of this project requires explicit permission from Rael  
-✔ Redistributed versions must use the same license  
+✔ Free for personal, non-commercial use, including videos and free, non-monetized servers  
+✔ Credit appreciated in videos, required for forks and modified versions  
+✔ Modified versions may be redistributed under the license terms, unmodified copies may not  
+✔ Forks may keep this license, a different license requires explicit permission from Rael  
 
 </details>
 
