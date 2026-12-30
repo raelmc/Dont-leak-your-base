@@ -1,1 +1,16 @@
-{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Hide Bedrock","rpo.dlyb.hideOres":"Hide Ores","rpo.dlyb.hideStones":"Hide Stones","rpo.dlyb.hideGravel":"Hide Gravel","rpo.dlyb.dirtAsStone":"Hide Dirt","rpo.dlyb.hideWaterColor":"Hide Water Colour","rpo.dlyb.hideGrassColor":"Hide Grass Colour","rpo.dlyb.hideFoliageColor":"Hide Foliage Colour","rpo.dlyb.Preset.default":"Default","rpo.dlyb.Preset.minimal":"Minimal","rpo.dlyb.Preset.everything":"Everything","rpo.dlyb.newOres":"New Ores","rpo.dlyb.newOres.hideCinnabarSulfur":"Hide Cinnabar and Sulfur"}
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Hide Bedrock",
+  "rpo.dlyb.hideOres": "Hide Ores",
+  "rpo.dlyb.hideStones": "Hide Stones",
+  "rpo.dlyb.hideGravel": "Hide Gravel",
+  "rpo.dlyb.dirtAsStone": "Hide Dirt",
+  "rpo.dlyb.hideWaterColor": "Hide Water Colour",
+  "rpo.dlyb.hideGrassColor": "Hide Grass Colour",
+  "rpo.dlyb.hideFoliageColor": "Hide Foliage Colour",
+  "rpo.dlyb.Preset.default": "Default",
+  "rpo.dlyb.Preset.minimal": "Minimal",
+  "rpo.dlyb.Preset.everything": "Everything",
+  "rpo.dlyb.newOres": "New Ores",
+  "rpo.dlyb.newOres.hideCinnabarSulfur": "Hide Cinnabar and Sulfur"
+}
