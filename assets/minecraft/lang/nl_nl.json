@@ -1,1 +1,16 @@
-{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Bodemsteen verbergen","rpo.dlyb.hideOres":"Ertsen verbergen","rpo.dlyb.hideStones":"Stenen verbergen","rpo.dlyb.hideGravel":"Grind verbergen","rpo.dlyb.dirtAsStone":"Aarde verbergen","rpo.dlyb.hideWaterColor":"Waterkleur verbergen","rpo.dlyb.hideGrassColor":"Graskleur verbergen","rpo.dlyb.hideFoliageColor":"Bladkleur verbergen","rpo.dlyb.Preset.default":"Standaard","rpo.dlyb.Preset.minimal":"Minimaal","rpo.dlyb.Preset.everything":"Alles","rpo.dlyb.newOres":"Nieuwe ertsen","rpo.dlyb.newOres.hideCinnabarSulfur":"Cinnaber en zwavel verbergen"}
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Bodemsteen verbergen",
+  "rpo.dlyb.hideOres": "Ertsen verbergen",
+  "rpo.dlyb.hideStones": "Stenen verbergen",
+  "rpo.dlyb.hideGravel": "Grind verbergen",
+  "rpo.dlyb.dirtAsStone": "Aarde verbergen",
+  "rpo.dlyb.hideWaterColor": "Waterkleur verbergen",
+  "rpo.dlyb.hideGrassColor": "Graskleur verbergen",
+  "rpo.dlyb.hideFoliageColor": "Bladkleur verbergen",
+  "rpo.dlyb.Preset.default": "Standaard",
+  "rpo.dlyb.Preset.minimal": "Minimaal",
+  "rpo.dlyb.Preset.everything": "Alles",
+  "rpo.dlyb.newOres": "Nieuwe ertsen",
+  "rpo.dlyb.newOres.hideCinnabarSulfur": "Cinnaber en zwavel verbergen"
+}

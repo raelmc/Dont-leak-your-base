@@ -1,1 +1,16 @@
-{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Ocultar a rocha matriz","rpo.dlyb.hideOres":"Ocultar os minérios","rpo.dlyb.hideStones":"Ocultar as pedras","rpo.dlyb.hideGravel":"Ocultar o cascalho","rpo.dlyb.dirtAsStone":"Ocultar a terra","rpo.dlyb.hideWaterColor":"Ocultar a cor da água","rpo.dlyb.hideGrassColor":"Ocultar a cor da grama","rpo.dlyb.hideFoliageColor":"Ocultar a cor da folhagem","rpo.dlyb.Preset.default":"Padrão","rpo.dlyb.Preset.minimal":"Mínimo","rpo.dlyb.Preset.everything":"Tudo","rpo.dlyb.newOres":"Novos minérios","rpo.dlyb.newOres.hideCinnabarSulfur":"Ocultar cinábrio e enxofre"}
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Ocultar a rocha matriz",
+  "rpo.dlyb.hideOres": "Ocultar os minérios",
+  "rpo.dlyb.hideStones": "Ocultar as pedras",
+  "rpo.dlyb.hideGravel": "Ocultar o cascalho",
+  "rpo.dlyb.dirtAsStone": "Ocultar a terra",
+  "rpo.dlyb.hideWaterColor": "Ocultar a cor da água",
+  "rpo.dlyb.hideGrassColor": "Ocultar a cor da grama",
+  "rpo.dlyb.hideFoliageColor": "Ocultar a cor da folhagem",
+  "rpo.dlyb.Preset.default": "Padrão",
+  "rpo.dlyb.Preset.minimal": "Mínimo",
+  "rpo.dlyb.Preset.everything": "Tudo",
+  "rpo.dlyb.newOres": "Novos minérios",
+  "rpo.dlyb.newOres.hideCinnabarSulfur": "Ocultar cinábrio e enxofre"
+}

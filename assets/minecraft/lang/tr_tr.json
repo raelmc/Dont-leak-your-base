@@ -1,1 +1,16 @@
-{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Katman kayasını gizle","rpo.dlyb.hideOres":"Cevherleri gizle","rpo.dlyb.hideStones":"Taşları gizle","rpo.dlyb.hideGravel":"Çakılı gizle","rpo.dlyb.dirtAsStone":"Toprağı gizle","rpo.dlyb.hideWaterColor":"Su rengini gizle","rpo.dlyb.hideGrassColor":"Çimen rengini gizle","rpo.dlyb.hideFoliageColor":"Yaprak rengini gizle","rpo.dlyb.Preset.default":"Varsayılan","rpo.dlyb.Preset.minimal":"Asgari","rpo.dlyb.Preset.everything":"Her şey","rpo.dlyb.newOres":"Yeni cevherler","rpo.dlyb.newOres.hideCinnabarSulfur":"Zinnober ve kükürdü gizle"}
+{
+  "rpo.dlyb": "Don’t leak your base!",
+  "rpo.dlyb.hideBedrock": "Katman kayasını gizle",
+  "rpo.dlyb.hideOres": "Cevherleri gizle",
+  "rpo.dlyb.hideStones": "Taşları gizle",
+  "rpo.dlyb.hideGravel": "Çakılı gizle",
+  "rpo.dlyb.dirtAsStone": "Toprağı gizle",
+  "rpo.dlyb.hideWaterColor": "Su rengini gizle",
+  "rpo.dlyb.hideGrassColor": "Çimen rengini gizle",
+  "rpo.dlyb.hideFoliageColor": "Yaprak rengini gizle",
+  "rpo.dlyb.Preset.default": "Varsayılan",
+  "rpo.dlyb.Preset.minimal": "Asgari",
+  "rpo.dlyb.Preset.everything": "Her şey",
+  "rpo.dlyb.newOres": "Yeni cevherler",
+  "rpo.dlyb.newOres.hideCinnabarSulfur": "Zinnober ve kükürdü gizle"
+}
