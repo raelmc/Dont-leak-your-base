@@ -1,3 +1,20 @@
+<div align="center">
+
+<img src="pack.png" alt="Don't leak your base! logo" width="200">
+
+# Don't leak your base!
+
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/kQAFYr7D?logo=modrinth&label=downloads&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Modrinth Followers](https://img.shields.io/modrinth/followers/kQAFYr7D?logo=modrinth&label=followers&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/kQAFYr7D?logo=modrinth&label=minecraft&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base/versions)
+
+[![View on Modrinth](https://img.shields.io/badge/View%20on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Join our Discord](https://img.shields.io/badge/Join%20our-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/SnV4ZVjaQJ)
+
+</div>
+
+---
+
 # Overview
 
 A single screenshot or video of your secret base can be enough to leak its coordinates.  
@@ -22,8 +39,6 @@ Especially useful for content creators and streamers.
 - Removes biome colors from water, grass, and leaves.
 - Includes three presets: Default, Minimal, and Everything.
 - Includes translations in 21 languages.
-
-
 
 ### How do these exploits work?
 
@@ -54,3 +69,9 @@ Licensed under [Rael Custom Non-Commercial License v1.0](https://raw.githubuserc
 ✔ Redistributed versions must use the same license  
 
 </details>
+
+## 🤖 AI Disclaimer
+
+**Contains AI-generated code and text**
+
+As of Update 1.3, I used AI to speed up repetitive tasks by copying and adapting existing JSON files for other blocks. I designed the pack’s original structure and all textures myself. The translations were also AI-generated.
