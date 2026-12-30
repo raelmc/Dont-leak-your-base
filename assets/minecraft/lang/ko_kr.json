@@ -1,14 +1,1 @@
-{
-  "rpo.dlyb": "Don’t leak your base!",
-  "rpo.dlyb.hideBedrock": "기반암 숨기기",
-  "rpo.dlyb.hideOres": "광석 숨기기",
-  "rpo.dlyb.hideStones": "돌 종류 숨기기",
-  "rpo.dlyb.hideGravel": "자갈 숨기기",
-  "rpo.dlyb.dirtAsStone": "흙 숨기기",
-  "rpo.dlyb.hideWaterColor": "물 색상 숨기기",
-  "rpo.dlyb.hideGrassColor": "잔디 색상 숨기기",
-  "rpo.dlyb.hideFoliageColor": "나뭇잎 색상 숨기기",
-  "rpo.dlyb.Preset.default": "기본값",
-  "rpo.dlyb.Preset.minimal": "최소",
-  "rpo.dlyb.Preset.everything": "모두"
-}
+{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"기반암 숨기기","rpo.dlyb.hideOres":"광석 숨기기","rpo.dlyb.hideStones":"돌 종류 숨기기","rpo.dlyb.hideGravel":"자갈 숨기기","rpo.dlyb.dirtAsStone":"흙 숨기기","rpo.dlyb.hideWaterColor":"물 색상 숨기기","rpo.dlyb.hideGrassColor":"잔디 색상 숨기기","rpo.dlyb.hideFoliageColor":"나뭇잎 색상 숨기기","rpo.dlyb.Preset.default":"기본값","rpo.dlyb.Preset.minimal":"최소","rpo.dlyb.Preset.everything":"모두","rpo.dlyb.newOres":"새 광석","rpo.dlyb.newOres.hideCinnabarSulfur":"진사와 황 숨기기"}

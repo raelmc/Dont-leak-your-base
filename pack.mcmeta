@@ -1,7 +1,1 @@
-{
-  "pack": {
-    "description": "For DonutSMP, HugoSMP, etc. §6by @raelmc",
-    "min_format": 84,
-    "max_format": [97, 1]
-  }
-}
+{"pack":{"description":"For DonutSMP, HugoSMP, etc. \u00a76by @raelmc","min_format":84,"max_format":[104,0]},"overlays":{"entries":[{"directory":"overlay_26_1_26_3","min_format":84,"max_format":[97,1]}]}}

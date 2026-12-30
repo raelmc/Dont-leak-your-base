@@ -1,14 +1,1 @@
-{
-  "rpo.dlyb": "Don’t leak your base!",
-  "rpo.dlyb.hideBedrock": "Ukryj skałę macierzystą",
-  "rpo.dlyb.hideOres": "Ukryj rudy",
-  "rpo.dlyb.hideStones": "Ukryj kamienie",
-  "rpo.dlyb.hideGravel": "Ukryj żwir",
-  "rpo.dlyb.dirtAsStone": "Ukryj ziemię",
-  "rpo.dlyb.hideWaterColor": "Ukryj kolor wody",
-  "rpo.dlyb.hideGrassColor": "Ukryj kolor trawy",
-  "rpo.dlyb.hideFoliageColor": "Ukryj kolor liści",
-  "rpo.dlyb.Preset.default": "Domyślne",
-  "rpo.dlyb.Preset.minimal": "Minimalne",
-  "rpo.dlyb.Preset.everything": "Wszystko"
-}
+{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Ukryj skałę macierzystą","rpo.dlyb.hideOres":"Ukryj rudy","rpo.dlyb.hideStones":"Ukryj kamienie","rpo.dlyb.hideGravel":"Ukryj żwir","rpo.dlyb.dirtAsStone":"Ukryj ziemię","rpo.dlyb.hideWaterColor":"Ukryj kolor wody","rpo.dlyb.hideGrassColor":"Ukryj kolor trawy","rpo.dlyb.hideFoliageColor":"Ukryj kolor liści","rpo.dlyb.Preset.default":"Domyślne","rpo.dlyb.Preset.minimal":"Minimalne","rpo.dlyb.Preset.everything":"Wszystko","rpo.dlyb.newOres":"Nowe rudy","rpo.dlyb.newOres.hideCinnabarSulfur":"Ukryj cynober i siarkę"}

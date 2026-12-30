@@ -1,14 +1,1 @@
-{
-  "rpo.dlyb": "Don’t leak your base!",
-  "rpo.dlyb.hideBedrock": "Skjul grunnfjell",
-  "rpo.dlyb.hideOres": "Skjul malm",
-  "rpo.dlyb.hideStones": "Skjul stein",
-  "rpo.dlyb.hideGravel": "Skjul grus",
-  "rpo.dlyb.dirtAsStone": "Skjul jord",
-  "rpo.dlyb.hideWaterColor": "Skjul vannfargen",
-  "rpo.dlyb.hideGrassColor": "Skjul gressfargen",
-  "rpo.dlyb.hideFoliageColor": "Skjul løvfargen",
-  "rpo.dlyb.Preset.default": "Standard",
-  "rpo.dlyb.Preset.minimal": "Minimal",
-  "rpo.dlyb.Preset.everything": "Alt"
-}
+{"rpo.dlyb":"Don’t leak your base!","rpo.dlyb.hideBedrock":"Skjul grunnfjell","rpo.dlyb.hideOres":"Skjul malm","rpo.dlyb.hideStones":"Skjul stein","rpo.dlyb.hideGravel":"Skjul grus","rpo.dlyb.dirtAsStone":"Skjul jord","rpo.dlyb.hideWaterColor":"Skjul vannfargen","rpo.dlyb.hideGrassColor":"Skjul gressfargen","rpo.dlyb.hideFoliageColor":"Skjul løvfargen","rpo.dlyb.Preset.default":"Standard","rpo.dlyb.Preset.minimal":"Minimal","rpo.dlyb.Preset.everything":"Alt","rpo.dlyb.newOres":"Nye malmer","rpo.dlyb.newOres.hideCinnabarSulfur":"Skjul sinober og svovel"}
