@@ -8,8 +8,9 @@
 [![Modrinth Followers](https://img.shields.io/modrinth/followers/kQAFYr7D?logo=modrinth&label=followers&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
 [![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/kQAFYr7D?logo=modrinth&label=minecraft&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base/versions)
 
-[![View on Modrinth](https://img.shields.io/badge/View%20on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/resourcepack/dont-leak-your-base)
-[![Join our Discord](https://img.shields.io/badge/Join%20our-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/SnV4ZVjaQJ)
+[![Auf Modrinth ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base)
+[![Modrinth-Galerie ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/modrinth-gallery_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base/gallery)
+[![Discord beitreten](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-singular_64h.png)](https://discord.com/invite/SnV4ZVjaQJ)
 
 </div>
 
@@ -23,11 +24,6 @@ This pack removes visual patterns (such as bedrock and block rotation) that base
 All features can be toggled in the [Resource Pack Options](https://modrinth.com/mod/respackopts) menu if installed.
 
 Especially useful for content creators and streamers. 
-
-[![Auf Modrinth ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base)
-[![Modrinth-Galerie ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/modrinth-gallery_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base/gallery)
-[![Discord beitreten](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-singular_64h.png)](https://discord.com/invite/SnV4ZVjaQJ)
-
 
 # Features
 
