@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "최소",
   "rpo.dlyb.Preset.everything": "모두",
   "rpo.dlyb.hideCinnabarSulfur": "진사와 황 숨기기",
-  "rpo.dlyb.hidePlantOffsets": "식물 오프셋 숨기기"
+  "rpo.dlyb.hidePlantOffsets": "식물 오프셋 숨기기",
+  "rpo.dlyb.compass": "나침반",
+  "rpo.dlyb.sky": "하늘",
+  "rpo.dlyb.compass.hideCompassDirection": "나침반 방향 숨기기",
+  "rpo.dlyb.sky.hideSky": "하늘 숨기기"
 }

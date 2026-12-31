@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Mínimo",
   "rpo.dlyb.Preset.everything": "Todo",
   "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinabrio y azufre",
-  "rpo.dlyb.hidePlantOffsets": "Ocultar desplazamientos de plantas"
+  "rpo.dlyb.hidePlantOffsets": "Ocultar desplazamientos de plantas",
+  "rpo.dlyb.compass": "Brújula",
+  "rpo.dlyb.sky": "Cielo",
+  "rpo.dlyb.compass.hideCompassDirection": "Ocultar la dirección de la brújula",
+  "rpo.dlyb.sky.hideSky": "Ocultar el cielo"
 }

@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Everything",
   "rpo.dlyb.hideCinnabarSulfur": "Hide Cinnabar and Sulfur",
-  "rpo.dlyb.hidePlantOffsets": "Hide Plant Offsets"
+  "rpo.dlyb.hidePlantOffsets": "Hide Plant Offsets",
+  "rpo.dlyb.compass": "Compass",
+  "rpo.dlyb.sky": "Sky",
+  "rpo.dlyb.compass.hideCompassDirection": "Hide Compass Direction",
+  "rpo.dlyb.sky.hideSky": "Hide Sky"
 }

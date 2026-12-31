@@ -1,7 +1,10 @@
 {
   "id": "dlyb",
   "version": 13,
-  "capabilities": ["FileFilter", "DirFilter"],
+  "capabilities": [
+    "FileFilter",
+    "DirFilter"
+  ],
   "conf": {
     "hideBedrock": true,
     "hideOres": true,
@@ -13,7 +16,11 @@
     "hideFoliageColor": false,
     "hidePlantOffsets": false,
     "hideCinnabarSulfur": true,
-    "hideCompassDirection": false,
-    "hideSky": false
+    "compass": {
+      "hideCompassDirection": false
+    },
+    "sky": {
+      "hideSky": false
+    }
   }
 }

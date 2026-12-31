@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Minimalne",
   "rpo.dlyb.Preset.everything": "Wszystko",
   "rpo.dlyb.hideCinnabarSulfur": "Ukryj cynober i siarkę",
-  "rpo.dlyb.hidePlantOffsets": "Ukryj przesunięcia roślin"
+  "rpo.dlyb.hidePlantOffsets": "Ukryj przesunięcia roślin",
+  "rpo.dlyb.compass": "Kompas",
+  "rpo.dlyb.sky": "Niebo",
+  "rpo.dlyb.compass.hideCompassDirection": "Ukryj kierunek kompasu",
+  "rpo.dlyb.sky.hideSky": "Ukryj niebo"
 }

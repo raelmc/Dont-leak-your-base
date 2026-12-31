@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Alt",
   "rpo.dlyb.hideCinnabarSulfur": "Skjul sinober og svovel",
-  "rpo.dlyb.hidePlantOffsets": "Skjul planteforskyvninger"
+  "rpo.dlyb.hidePlantOffsets": "Skjul planteforskyvninger",
+  "rpo.dlyb.compass": "Kompass",
+  "rpo.dlyb.sky": "Himmel",
+  "rpo.dlyb.compass.hideCompassDirection": "Skjul kompassretning",
+  "rpo.dlyb.sky.hideSky": "Skjul himmelen"
 }

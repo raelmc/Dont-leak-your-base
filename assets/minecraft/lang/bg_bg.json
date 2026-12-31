@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Минимално",
   "rpo.dlyb.Preset.everything": "Всичко",
   "rpo.dlyb.hideCinnabarSulfur": "Скрий цинабар и сяра",
-  "rpo.dlyb.hidePlantOffsets": "Скрий случайните отмествания на растенията"
+  "rpo.dlyb.hidePlantOffsets": "Скрий случайните отмествания на растенията",
+  "rpo.dlyb.compass": "Компас",
+  "rpo.dlyb.sky": "Небе",
+  "rpo.dlyb.compass.hideCompassDirection": "Скриване на посоката на компаса",
+  "rpo.dlyb.sky.hideSky": "Скриване на небето"
 }

@@ -9,6 +9,10 @@
   "hideFoliageColor": true,
   "hidePlantOffsets": true,
   "hideCinnabarSulfur": true,
-  "hideCompassDirection": true,
-  "hideSky": true
+  "compass": {
+    "hideCompassDirection": true
+  },
+  "sky": {
+    "hideSky": true
+  }
 }

@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Minimaal",
   "rpo.dlyb.Preset.everything": "Alles",
   "rpo.dlyb.hideCinnabarSulfur": "Cinnaber en zwavel verbergen",
-  "rpo.dlyb.hidePlantOffsets": "Plantverschuivingen verbergen"
+  "rpo.dlyb.hidePlantOffsets": "Plantverschuivingen verbergen",
+  "rpo.dlyb.compass": "Kompas",
+  "rpo.dlyb.sky": "Hemel",
+  "rpo.dlyb.compass.hideCompassDirection": "Kompasrichting verbergen",
+  "rpo.dlyb.sky.hideSky": "Hemel verbergen"
 }

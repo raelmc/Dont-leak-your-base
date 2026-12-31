@@ -11,5 +11,9 @@
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Totul",
   "rpo.dlyb.hideCinnabarSulfur": "Ascunde cinabrul și sulful",
-  "rpo.dlyb.hidePlantOffsets": "Ascunde decalajele plantelor"
+  "rpo.dlyb.hidePlantOffsets": "Ascunde decalajele plantelor",
+  "rpo.dlyb.compass": "Busolă",
+  "rpo.dlyb.sky": "Cer",
+  "rpo.dlyb.compass.hideCompassDirection": "Ascunde direcția busolei",
+  "rpo.dlyb.sky.hideSky": "Ascunde cerul"
 }
