@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "デフォルト",
   "rpo.dlyb.Preset.minimal": "最小限",
   "rpo.dlyb.Preset.everything": "すべて",
-  "rpo.dlyb.newOres": "新しい鉱石",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "辰砂と硫黄を隠す"
+  "rpo.dlyb.hideCinnabarSulfur": "辰砂と硫黄を隠す"
 }

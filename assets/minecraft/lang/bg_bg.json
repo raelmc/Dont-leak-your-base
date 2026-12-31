@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "По подразбиране",
   "rpo.dlyb.Preset.minimal": "Минимално",
   "rpo.dlyb.Preset.everything": "Всичко",
-  "rpo.dlyb.newOres": "Нови руди",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Скрий цинабар и сяра"
+  "rpo.dlyb.hideCinnabarSulfur": "Скрий цинабар и сяра"
 }

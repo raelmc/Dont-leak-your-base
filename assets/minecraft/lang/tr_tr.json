@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Varsayılan",
   "rpo.dlyb.Preset.minimal": "Asgari",
   "rpo.dlyb.Preset.everything": "Her şey",
-  "rpo.dlyb.newOres": "Yeni cevherler",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Zinnober ve kükürdü gizle"
+  "rpo.dlyb.hideCinnabarSulfur": "Zinnober ve kükürdü gizle"
 }

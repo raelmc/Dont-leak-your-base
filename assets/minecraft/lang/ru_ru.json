@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "По умолчанию",
   "rpo.dlyb.Preset.minimal": "Минимум",
   "rpo.dlyb.Preset.everything": "Всё",
-  "rpo.dlyb.newOres": "Новые руды",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Скрыть киноварь и серу"
+  "rpo.dlyb.hideCinnabarSulfur": "Скрыть киноварь и серу"
 }

@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Implicit",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Totul",
-  "rpo.dlyb.newOres": "Minereuri noi",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Ascunde cinabru și sulf"
+  "rpo.dlyb.hideCinnabarSulfur": "Ascunde cinabru și sulf"
 }

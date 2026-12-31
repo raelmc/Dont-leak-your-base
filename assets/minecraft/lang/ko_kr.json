@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "기본값",
   "rpo.dlyb.Preset.minimal": "최소",
   "rpo.dlyb.Preset.everything": "모두",
-  "rpo.dlyb.newOres": "새 광석",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "진사와 황 숨기기"
+  "rpo.dlyb.hideCinnabarSulfur": "진사와 황 숨기기"
 }

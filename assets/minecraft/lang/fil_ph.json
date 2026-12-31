@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Karaniwan",
   "rpo.dlyb.Preset.minimal": "Pinakakaunti",
   "rpo.dlyb.Preset.everything": "Lahat",
-  "rpo.dlyb.newOres": "Mga bagong ore",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Itago ang cinnabar at sulfur"
+  "rpo.dlyb.hideCinnabarSulfur": "Itago ang cinnabar at sulfur"
 }

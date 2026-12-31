@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Default",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Everything",
-  "rpo.dlyb.newOres": "New Ores",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Hide Cinnabar and Sulfur"
+  "rpo.dlyb.hideCinnabarSulfur": "Hide Cinnabar and Sulfur"
 }

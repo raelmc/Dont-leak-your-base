@@ -11,6 +11,6 @@
     "hideWaterColor": true,
     "hideGrassColor": true,
     "hideFoliageColor": false,
-    "newOres": {"hideCinnabarSulfur": true}
+    "hideCinnabarSulfur": true
   }
 }

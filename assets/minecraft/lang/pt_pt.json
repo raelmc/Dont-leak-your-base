@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Padrão",
   "rpo.dlyb.Preset.minimal": "Mínimo",
   "rpo.dlyb.Preset.everything": "Tudo",
-  "rpo.dlyb.newOres": "Novos minérios",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Ocultar cinábrio e enxofre"
+  "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinábrio e enxofre"
 }

@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Domyślne",
   "rpo.dlyb.Preset.minimal": "Minimalne",
   "rpo.dlyb.Preset.everything": "Wszystko",
-  "rpo.dlyb.newOres": "Nowe rudy",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Ukryj cynober i siarkę"
+  "rpo.dlyb.hideCinnabarSulfur": "Ukryj cynober i siarkę"
 }

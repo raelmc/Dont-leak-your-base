@@ -11,6 +11,5 @@
   "rpo.dlyb.Preset.default": "Standard",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Alt",
-  "rpo.dlyb.newOres": "Nye malmer",
-  "rpo.dlyb.newOres.hideCinnabarSulfur": "Skjul sinober og svovel"
+  "rpo.dlyb.hideCinnabarSulfur": "Skjul sinober og svovel"
 }
