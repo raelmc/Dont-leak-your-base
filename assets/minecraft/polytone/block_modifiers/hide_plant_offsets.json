@@ -12,6 +12,10 @@
     "minecraft:hanging_roots",
     "minecraft:tall_seagrass",
     {
+      "id": "minecraft:small_dripleaf",
+      "required": false
+    },
+    {
       "id": "minecraft:short_grass",
       "required": false
     },
@@ -96,11 +100,11 @@
       "required": false
     },
     {
-      "id": "minecraft:eyeblossom_open",
+      "id": "minecraft:open_eyeblossom",
       "required": false
     },
     {
-      "id": "minecraft:eyeblossom_closed",
+      "id": "minecraft:closed_eyeblossom",
       "required": false
     }
   ],
