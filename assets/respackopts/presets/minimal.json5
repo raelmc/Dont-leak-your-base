@@ -1,12 +1,14 @@
 {
-  "hideBedrock": true,
-  "hideOres": true,
-  "hideStones": true,
+  "hideBedrock": false,
+  "hideOres": false,
+  "hideStones": false,
   "hideGravel": false,
   "dirtAsStone": false,
   "hideWaterColor": false,
   "hideGrassColor": false,
   "hideFoliageColor": false,
   "hidePlantOffsets": false,
-  "hideCinnabarSulfur": true
+  "hideCinnabarSulfur": false,
+  "hideCompassDirection": false,
+  "hideSky": false
 }

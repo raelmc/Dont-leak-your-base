@@ -12,6 +12,8 @@
     "hideGrassColor": true,
     "hideFoliageColor": false,
     "hidePlantOffsets": false,
-    "hideCinnabarSulfur": true
+    "hideCinnabarSulfur": true,
+    "hideCompassDirection": false,
+    "hideSky": false
   }
 }

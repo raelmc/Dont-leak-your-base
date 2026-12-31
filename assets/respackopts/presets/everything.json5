@@ -8,5 +8,7 @@
   "hideGrassColor": true,
   "hideFoliageColor": true,
   "hidePlantOffsets": true,
-  "hideCinnabarSulfur": true
+  "hideCinnabarSulfur": true,
+  "hideCompassDirection": true,
+  "hideSky": true
 }
