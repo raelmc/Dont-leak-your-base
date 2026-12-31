@@ -21,6 +21,8 @@
 A single screenshot or video of your secret base can be enough to leak its coordinates.  
 This pack removes visual patterns (such as bedrock and block rotation) that base finders use to exploit coordinates.
 
+Supports Minecraft Java Edition 1.21–26.4.
+
 All features can be toggled in the [Resource Pack Options](https://modrinth.com/mod/respackopts) menu if installed.
 
 Especially useful for content creators and streamers. 
@@ -29,14 +31,16 @@ Especially useful for content creators and streamers.
 
 - Makes bedrock look like deepslate.
 - Removes random rotations from natural block textures.
-- Makes ores look like stone or deepslate.
+- Makes ores look like stone or deepslate, including cinnabar and sulfur.
 - Hides tuff, andesite, granite, diorite, and gravel.
 - Hides dirt.
 - Removes biome colors from water, grass, and leaves.
-- Includes three presets: Default, Minimal, and Everything.
+- Can hide foliage color and grass color.
+- Can remove random plant offsets (requires Polytone).
+- Includes two presets: Minimal and Everything. Minimal leaves bedrock, ores, and stones visible; Everything enables all available options.
 - Includes translations in 21 languages.
 - Hides compass direction.
-- Hides the sky (sun, moon, clouds, stars, and sunrise/sunset effects).
+- Hides stars and sunrise/sunset effects in the sky (requires Polytone).
 
 ### How do these exploits work?
 
@@ -51,7 +55,7 @@ If you notice any missing patches or features, please report them on our Discord
 
 All dependencies are optional, but required for the full experience.
 - [Resource Pack Options](https://modrinth.com/mod/respackopts) provides the in-game configuration menu for the pack.
-- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water and grass color) and for some sky effects.
+- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water, grass, and foliage color), hide plant offsets, or use the sky effects.
 
 
 ## License
