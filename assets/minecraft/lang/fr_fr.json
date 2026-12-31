@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Masquer la couleur du feuillage",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Tout",
-  "rpo.dlyb.hideCinnabarSulfur": "Masquer le cinabre et le soufre"
+  "rpo.dlyb.hideCinnabarSulfur": "Masquer le cinabre et le soufre",
+  "rpo.dlyb.hidePlantOffsets": "Masquer les décalages des plantes"
 }

@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "葉の色を隠す",
   "rpo.dlyb.Preset.minimal": "最小限",
   "rpo.dlyb.Preset.everything": "すべて",
-  "rpo.dlyb.hideCinnabarSulfur": "辰砂と硫黄を隠す"
+  "rpo.dlyb.hideCinnabarSulfur": "辰砂と硫黄を隠す",
+  "rpo.dlyb.hidePlantOffsets": "植物のオフセットを隠す"
 }

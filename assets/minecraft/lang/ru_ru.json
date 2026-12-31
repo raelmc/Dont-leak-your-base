@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Скрыть цвет листвы",
   "rpo.dlyb.Preset.minimal": "Минимум",
   "rpo.dlyb.Preset.everything": "Всё",
-  "rpo.dlyb.hideCinnabarSulfur": "Скрыть киноварь и серу"
+  "rpo.dlyb.hideCinnabarSulfur": "Скрыть киноварь и серу",
+  "rpo.dlyb.hidePlantOffsets": "Скрыть смещения растений"
 }

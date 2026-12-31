@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Bladkleur verbergen",
   "rpo.dlyb.Preset.minimal": "Minimaal",
   "rpo.dlyb.Preset.everything": "Alles",
-  "rpo.dlyb.hideCinnabarSulfur": "Cinnaber en zwavel verbergen"
+  "rpo.dlyb.hideCinnabarSulfur": "Cinnaber en zwavel verbergen",
+  "rpo.dlyb.hidePlantOffsets": "Plantverschuivingen verbergen"
 }

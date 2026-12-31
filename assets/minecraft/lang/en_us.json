@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Hide Foliage Color",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Everything",
-  "rpo.dlyb.hideCinnabarSulfur": "Hide Cinnabar and Sulfur"
+  "rpo.dlyb.hideCinnabarSulfur": "Hide Cinnabar and Sulfur",
+  "rpo.dlyb.hidePlantOffsets": "Hide Plant Offsets"
 }

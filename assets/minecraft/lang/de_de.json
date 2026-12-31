@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Laubfarbe verbergen",
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Alles",
-  "rpo.dlyb.hideCinnabarSulfur": "Zinnober und Schwefel verbergen"
+  "rpo.dlyb.hideCinnabarSulfur": "Zinnober und Schwefel verbergen",
+  "rpo.dlyb.hidePlantOffsets": "Pflanzenversatz verbergen"
 }

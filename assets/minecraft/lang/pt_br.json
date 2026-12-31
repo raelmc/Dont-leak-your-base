@@ -10,5 +10,6 @@
   "rpo.dlyb.hideFoliageColor": "Ocultar a cor da folhagem",
   "rpo.dlyb.Preset.minimal": "Mínimo",
   "rpo.dlyb.Preset.everything": "Tudo",
-  "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinábrio e enxofre"
+  "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinábrio e enxofre",
+  "rpo.dlyb.hidePlantOffsets": "Ocultar deslocamentos das plantas"
 }
