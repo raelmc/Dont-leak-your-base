@@ -6,7 +6,7 @@
 
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/kQAFYr7D?logo=modrinth&label=downloads&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
 [![Modrinth Followers](https://img.shields.io/modrinth/followers/kQAFYr7D?logo=modrinth&label=followers&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base)
-[![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/kQAFYr7D?logo=minecraft&label=minecraft&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base/versions)
+[![Modrinth Game Versions](https://img.shields.io/modrinth/game-versions/kQAFYr7D?logo=modrinth&label=minecraft&color=00AF5C)](https://modrinth.com/resourcepack/dont-leak-your-base/versions)
 
 [![Auf Modrinth ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base)
 [![Modrinth-Galerie ansehen](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/modrinth-gallery_64h.png)](https://modrinth.com/resourcepack/dont-leak-your-base/gallery)
