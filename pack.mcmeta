@@ -10,7 +10,6 @@
     "entries": [
       {
         "directory": "overlay_26_1_26_3",
-        "formats": {"min_inclusive": 84, "max_inclusive": 97},
         "min_format": [84, 0],
         "max_format": [97, 1]
       }
