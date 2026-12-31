@@ -7,5 +7,6 @@
   "hideWaterColor": false,
   "hideGrassColor": false,
   "hideFoliageColor": false,
+  "hidePlantOffsets": false,
   "hideCinnabarSulfur": true
 }
