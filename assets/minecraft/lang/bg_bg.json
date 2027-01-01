@@ -8,7 +8,7 @@
   "rpo.dlyb.hideWaterColor": "Скрий цвета на водата",
   "rpo.dlyb.hideGrassColor": "Скрий цвета на тревата",
   "rpo.dlyb.hideFoliageColor": "Скрий цвета на листата",
-  "rpo.dlyb.Preset.default": "По подразбиране",
   "rpo.dlyb.Preset.minimal": "Минимално",
-  "rpo.dlyb.Preset.everything": "Всичко"
+  "rpo.dlyb.Preset.everything": "Всичко",
+  "rpo.dlyb.hideCinnabarSulfur": "Скрий цинабар и сяра"
 }

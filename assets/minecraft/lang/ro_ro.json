@@ -8,7 +8,7 @@
   "rpo.dlyb.hideWaterColor": "Ascunde culoarea apei",
   "rpo.dlyb.hideGrassColor": "Ascunde culoarea ierbii",
   "rpo.dlyb.hideFoliageColor": "Ascunde culoarea frunzișului",
-  "rpo.dlyb.Preset.default": "Implicit",
   "rpo.dlyb.Preset.minimal": "Minimal",
-  "rpo.dlyb.Preset.everything": "Totul"
+  "rpo.dlyb.Preset.everything": "Totul",
+  "rpo.dlyb.hideCinnabarSulfur": "Ascunde cinabrul și sulful"
 }

@@ -6,5 +6,6 @@
   "dirtAsStone": true,
   "hideWaterColor": true,
   "hideGrassColor": true,
-  "hideFoliageColor": true
+  "hideFoliageColor": true,
+  "hideCinnabarSulfur": true
 }

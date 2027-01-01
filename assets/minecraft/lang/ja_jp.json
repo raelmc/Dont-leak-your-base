@@ -8,7 +8,7 @@
   "rpo.dlyb.hideWaterColor": "水の色を隠す",
   "rpo.dlyb.hideGrassColor": "草の色を隠す",
   "rpo.dlyb.hideFoliageColor": "葉の色を隠す",
-  "rpo.dlyb.Preset.default": "デフォルト",
   "rpo.dlyb.Preset.minimal": "最小限",
-  "rpo.dlyb.Preset.everything": "すべて"
+  "rpo.dlyb.Preset.everything": "すべて",
+  "rpo.dlyb.hideCinnabarSulfur": "辰砂と硫黄を隠す"
 }

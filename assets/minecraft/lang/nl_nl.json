@@ -8,7 +8,7 @@
   "rpo.dlyb.hideWaterColor": "Waterkleur verbergen",
   "rpo.dlyb.hideGrassColor": "Graskleur verbergen",
   "rpo.dlyb.hideFoliageColor": "Bladkleur verbergen",
-  "rpo.dlyb.Preset.default": "Standaard",
   "rpo.dlyb.Preset.minimal": "Minimaal",
-  "rpo.dlyb.Preset.everything": "Alles"
+  "rpo.dlyb.Preset.everything": "Alles",
+  "rpo.dlyb.hideCinnabarSulfur": "Cinnaber en zwavel verbergen"
 }

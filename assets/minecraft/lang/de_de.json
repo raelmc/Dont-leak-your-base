@@ -8,7 +8,7 @@
   "rpo.dlyb.hideWaterColor": "Wasserfarbe verbergen",
   "rpo.dlyb.hideGrassColor": "Grasfarbe verbergen",
   "rpo.dlyb.hideFoliageColor": "Laubfarbe verbergen",
-  "rpo.dlyb.Preset.default": "Standard",
   "rpo.dlyb.Preset.minimal": "Minimal",
-  "rpo.dlyb.Preset.everything": "Alles"
+  "rpo.dlyb.Preset.everything": "Alles",
+  "rpo.dlyb.hideCinnabarSulfur": "Zinnober und Schwefel verbergen"
 }
