@@ -21,19 +21,23 @@
 A single screenshot or video of your secret base can be enough to leak its coordinates.  
 This pack removes visual patterns (such as bedrock and block rotation) that base finders use to exploit coordinates.
 
+Supports Minecraft 1.21 up to 26.4.
+
 All features can be toggled in the [Resource Pack Options](https://modrinth.com/mod/respackopts) menu if installed.
 
-Especially useful for content creators and streamers. 
+Especially useful for content creators and streamers.
 
 # Features
 
 - Makes bedrock look like deepslate.
-- Removes random rotations from natural block textures.
-- Makes ores look like stone or deepslate.
-- Hides tuff, andesite, granite, diorite, and gravel.
+- Removes random rotations from natural block textures (including netherrack, infested blocks, mud bricks, sculk, sea pickles and turtle eggs).
+- Makes ores look like stone or deepslate (including ancient debris as netherrack).
+- Hides tuff, andesite, granite, diorite, gravel and calcite.
 - Hides dirt.
-- Removes biome colors from water, grass, and leaves.
-- Includes three presets: Default, Minimal, and Everything.
+- Hides cinnabar and sulfur (own toggle).
+- Hides plant offsets (grass, ferns, flowers, pitcher plant, small dripleaf, roots and more), requires Polytone.
+- Removes biome colors from water, grass, and leaves (including jungle, acacia, mangrove leaves and vines).
+- Includes three presets: Everything, Minimal, and Default.
 - Includes translations in 21 languages.
 
 ### How do these exploits work?
@@ -42,22 +46,19 @@ More information about the exploits patched by this pack:
 - [Texture Rotation Exploit](https://minetexasanarchy.miraheze.org/wiki/Texture_Rotation_Exploit)
 - [Base Hunting](https://minetexasanarchy.miraheze.org/wiki/Basehunting)
 
-
 If you notice any missing patches or features, please report them on our Discord server.
 
 ## Dependencies
 
 All dependencies are optional, but required for the full experience.
 - [Resource Pack Options](https://modrinth.com/mod/respackopts) provides the in-game configuration menu for the pack.
-- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water and grass color).
-
+- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water and grass color) or plant offsets.
 
 ## License
 <details>
 <summary> 📜 License</summary>
 
 Licensed under [Rael Custom Non-Commercial License v2.0](LICENSE.md)
-
 
 ✔ Free for personal, non-commercial use, including videos and free, non-monetized servers  
 ✔ Credit appreciated in videos, required for forks and modified versions  
@@ -70,4 +71,4 @@ Licensed under [Rael Custom Non-Commercial License v2.0](LICENSE.md)
 
 **Contains AI-generated code and text**
 
-As of Update 1.3, I used AI to speed up repetitive tasks by copying and adapting existing JSON files for other blocks. I designed the pack’s original structure and all textures myself. The translations were also AI-generated.
+As of Update 1.3, I used AI to speed up repetitive tasks by copying and adapting existing JSON files for other blocks. I designed the pack's original structure and all textures myself. The translations were also AI-generated.
