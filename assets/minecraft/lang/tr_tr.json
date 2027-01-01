@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Pusula",
   "rpo.dlyb.sky": "Gökyüzü",
   "rpo.dlyb.compass.hideCompassDirection": "Pusula yönünü gizle",
-  "rpo.dlyb.sky.hideSky": "Gökyüzünü gizle"
+  "rpo.dlyb.sky.hideSky": "Gökyüzünü gizle",
+  "rpo.dlyb.spikeOffsets": "Sivri oluşumların kaymaları",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Rastgele kaymaları kaldır"
 }

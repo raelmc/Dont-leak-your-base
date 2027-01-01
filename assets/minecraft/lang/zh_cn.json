@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "指南针",
   "rpo.dlyb.sky": "天空",
   "rpo.dlyb.compass.hideCompassDirection": "隐藏指南针方向",
-  "rpo.dlyb.sky.hideSky": "隐藏天空"
+  "rpo.dlyb.sky.hideSky": "隐藏天空",
+  "rpo.dlyb.spikeOffsets": "尖刺偏移",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "移除随机偏移"
 }

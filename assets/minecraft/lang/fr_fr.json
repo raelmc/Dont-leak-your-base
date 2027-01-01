@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Boussole",
   "rpo.dlyb.sky": "Ciel",
   "rpo.dlyb.compass.hideCompassDirection": "Masquer la direction de la boussole",
-  "rpo.dlyb.sky.hideSky": "Masquer le ciel"
+  "rpo.dlyb.sky.hideSky": "Masquer le ciel",
+  "rpo.dlyb.spikeOffsets": "Décalages des pointes",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Supprimer les décalages aléatoires"
 }

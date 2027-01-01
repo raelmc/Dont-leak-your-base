@@ -5,7 +5,7 @@
   "rpo.dlyb.hideStones": "Ocultar as pedras",
   "rpo.dlyb.hideGravel": "Ocultar o cascalho",
   "rpo.dlyb.dirtAsStone": "Ocultar a terra",
-  "rpo.dlyb.hideWaterColor": "Ocultar a cor da água",
+  "rpo.dlyb.hideWaterColor": "Ocultar a cor da relva",
   "rpo.dlyb.hideGrassColor": "Ocultar a cor da relva",
   "rpo.dlyb.hideFoliageColor": "Ocultar a cor da folhagem",
   "rpo.dlyb.Preset.minimal": "Mínimo",
@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Bússola",
   "rpo.dlyb.sky": "Céu",
   "rpo.dlyb.compass.hideCompassDirection": "Ocultar direção da bússola",
-  "rpo.dlyb.sky.hideSky": "Ocultar céu"
+  "rpo.dlyb.sky.hideSky": "Ocultar céu",
+  "rpo.dlyb.spikeOffsets": "Deslocamentos dos espigões",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Remover deslocamentos aleatórios"
 }

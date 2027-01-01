@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Компас",
   "rpo.dlyb.sky": "Небо",
   "rpo.dlyb.compass.hideCompassDirection": "Скрыть направление компаса",
-  "rpo.dlyb.sky.hideSky": "Скрыть небо"
+  "rpo.dlyb.sky.hideSky": "Скрыть небо",
+  "rpo.dlyb.spikeOffsets": "Смещения остроконечных образований",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Убрать случайные смещения"
 }

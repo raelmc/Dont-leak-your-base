@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Brújula",
   "rpo.dlyb.sky": "Cielo",
   "rpo.dlyb.compass.hideCompassDirection": "Ocultar la dirección de la brújula",
-  "rpo.dlyb.sky.hideSky": "Ocultar el cielo"
+  "rpo.dlyb.sky.hideSky": "Ocultar el cielo",
+  "rpo.dlyb.spikeOffsets": "Desplazamientos de las estalagmitas",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Eliminar desplazamientos aleatorios"
 }

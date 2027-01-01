@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Kompass",
   "rpo.dlyb.sky": "Himmel",
   "rpo.dlyb.compass.hideCompassDirection": "Skjul kompassretning",
-  "rpo.dlyb.sky.hideSky": "Skjul himmelen"
+  "rpo.dlyb.sky.hideSky": "Skjul himmelen",
+  "rpo.dlyb.spikeOffsets": "Spissforskyvninger",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Fjern tilfeldige forskyvninger"
 }

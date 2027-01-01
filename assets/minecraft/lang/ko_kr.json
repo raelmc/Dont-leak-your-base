@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "나침반",
   "rpo.dlyb.sky": "하늘",
   "rpo.dlyb.compass.hideCompassDirection": "나침반 방향 숨기기",
-  "rpo.dlyb.sky.hideSky": "하늘 숨기기"
+  "rpo.dlyb.sky.hideSky": "하늘 숨기기",
+  "rpo.dlyb.spikeOffsets": "뾰족한 돌 오프셋",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "무작위 오프셋 제거"
 }

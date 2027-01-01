@@ -1,0 +1,9 @@
+{
+  "targets": [
+    {
+      "id": "minecraft:pointed_dripstone",
+      "required": false
+    }
+  ],
+  "offset_type": "none"
+}

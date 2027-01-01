@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "コンパス",
   "rpo.dlyb.sky": "空",
   "rpo.dlyb.compass.hideCompassDirection": "コンパスの方角を隠す",
-  "rpo.dlyb.sky.hideSky": "空を隠す"
+  "rpo.dlyb.sky.hideSky": "空を隠す",
+  "rpo.dlyb.spikeOffsets": "尖った石のオフセット",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "ランダムなオフセットを削除"
 }

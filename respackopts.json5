@@ -21,6 +21,9 @@
     },
     "sky": {
       "hideSky": false
+    },
+    "spikeOffsets": {
+      "removeRandomOffsets": false
     }
   }
 }

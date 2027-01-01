@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Kompas",
   "rpo.dlyb.sky": "Hemel",
   "rpo.dlyb.compass.hideCompassDirection": "Kompasrichting verbergen",
-  "rpo.dlyb.sky.hideSky": "Hemel verbergen"
+  "rpo.dlyb.sky.hideSky": "Hemel verbergen",
+  "rpo.dlyb.spikeOffsets": "Puntverschuivingen",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Willekeurige verschuivingen verwijderen"
 }

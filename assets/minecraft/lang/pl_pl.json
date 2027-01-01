@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Kompas",
   "rpo.dlyb.sky": "Niebo",
   "rpo.dlyb.compass.hideCompassDirection": "Ukryj kierunek kompasu",
-  "rpo.dlyb.sky.hideSky": "Ukryj niebo"
+  "rpo.dlyb.sky.hideSky": "Ukryj niebo",
+  "rpo.dlyb.spikeOffsets": "Przesunięcia skał",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Usuń losowe przesunięcia"
 }

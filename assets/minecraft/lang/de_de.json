@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Kompass",
   "rpo.dlyb.sky": "Himmel",
   "rpo.dlyb.compass.hideCompassDirection": "Kompassrichtung verbergen",
-  "rpo.dlyb.sky.hideSky": "Himmel ausblenden"
+  "rpo.dlyb.sky.hideSky": "Himmel ausblenden",
+  "rpo.dlyb.spikeOffsets": "Spitzenversatz",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Zufällige Versätze entfernen"
 }

@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Bússola",
   "rpo.dlyb.sky": "Céu",
   "rpo.dlyb.compass.hideCompassDirection": "Ocultar direção da bússola",
-  "rpo.dlyb.sky.hideSky": "Ocultar céu"
+  "rpo.dlyb.sky.hideSky": "Ocultar céu",
+  "rpo.dlyb.spikeOffsets": "Deslocamentos dos espigões",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Remover deslocamentos aleatórios"
 }

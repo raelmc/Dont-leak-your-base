@@ -15,5 +15,7 @@
   "rpo.dlyb.compass": "Compass",
   "rpo.dlyb.sky": "Langit",
   "rpo.dlyb.compass.hideCompassDirection": "Itago ang direksyon ng compass",
-  "rpo.dlyb.sky.hideSky": "Itago ang langit"
+  "rpo.dlyb.sky.hideSky": "Itago ang langit",
+  "rpo.dlyb.spikeOffsets": "Mga Offset ng Spike",
+  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Alisin ang mga Random na Offset"
 }
