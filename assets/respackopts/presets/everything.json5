@@ -9,13 +9,13 @@
   "hideFoliageColor": true,
   "hidePlantOffsets": true,
   "hideCinnabarSulfur": true,
-  "compass": {
-    "hideCompassDirection": true
+  "hideCompassDirection": {
+    "hidehideCompassDirectionDirection": true
   },
-  "sky": {
-    "hideSky": true
+  "hideSky": {
+    "hidehideSky": true
   },
-  "spikeOffsets": {
+  "removeRandomOffsets": {
     "removeRandomOffsets": true
   }
 }

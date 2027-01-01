@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "全部",
   "rpo.dlyb.hideCinnabarSulfur": "隐藏朱砂和硫磺",
   "rpo.dlyb.hidePlantOffsets": "隐藏植物偏移",
-  "rpo.dlyb.compass": "指南针",
-  "rpo.dlyb.sky": "天空",
-  "rpo.dlyb.compass.hideCompassDirection": "隐藏指南针方向",
-  "rpo.dlyb.sky.hideSky": "隐藏天空",
-  "rpo.dlyb.spikeOffsets": "尖刺偏移",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "移除随机偏移"
+  "rpo.dlyb.hideCompassDirection": "指南针",
+  "rpo.dlyb.hideSky": "天空",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "隐藏指南针方向",
+  "rpo.dlyb.hideSky.hidehideSky": "隐藏天空",
+  "rpo.dlyb.removeRandomOffsets": "尖刺偏移",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "移除随机偏移"
 }

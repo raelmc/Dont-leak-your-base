@@ -39,8 +39,8 @@ Especially useful for content creators and streamers.
 - Can remove random plant offsets (requires Polytone).
 - Includes two presets: Minimal and Everything. Minimal leaves bedrock, ores, and stones visible; Everything enables all available options.
 - Includes translations in 21 languages.
-- Hides compass direction.
-- Hides stars and sunrise/sunset effects in the sky (requires Polytone).
+- Hides hideCompassDirection direction.
+- Hides stars and sunrise/sunset effects in the hideSky (requires Polytone).
 
 ### How do these exploits work?
 
@@ -55,7 +55,7 @@ If you notice any missing patches or features, please report them on our Discord
 
 All dependencies are optional, but required for the full experience.
 - [Resource Pack Options](https://modrinth.com/mod/respackopts) provides the in-game configuration menu for the pack.
-- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water, grass, and foliage color), hide plant offsets, or use the sky effects.
+- [Polytone](https://modrinth.com/mod/polytone) is required if you want to disable biome tint (e.g. water, grass, and foliage color), hide plant offsets, or use the hideSky effects.
 
 
 ## License

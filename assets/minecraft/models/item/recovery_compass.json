@@ -1,4 +1,4 @@
 {
   "parent": "item/generated",
-  "textures": {"layer0": "item/recovery_compass_16"}
+  "textures": {"layer0": "item/recovery_hideCompassDirection_16"}
 }

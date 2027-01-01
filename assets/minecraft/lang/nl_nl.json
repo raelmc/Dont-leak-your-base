@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Alles",
   "rpo.dlyb.hideCinnabarSulfur": "Cinnaber en zwavel verbergen",
   "rpo.dlyb.hidePlantOffsets": "Plantverschuivingen verbergen",
-  "rpo.dlyb.compass": "Kompas",
-  "rpo.dlyb.sky": "Hemel",
-  "rpo.dlyb.compass.hideCompassDirection": "Kompasrichting verbergen",
-  "rpo.dlyb.sky.hideSky": "Hemel verbergen",
-  "rpo.dlyb.spikeOffsets": "Puntverschuivingen",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Willekeurige verschuivingen verwijderen"
+  "rpo.dlyb.hideCompassDirection": "Kompas",
+  "rpo.dlyb.hideSky": "Hemel",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Kompasrichting verbergen",
+  "rpo.dlyb.hideSky.hidehideSky": "Hemel verbergen",
+  "rpo.dlyb.removeRandomOffsets": "Puntverschuivingen",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Willekeurige verschuivingen verwijderen"
 }

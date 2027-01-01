@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Всичко",
   "rpo.dlyb.hideCinnabarSulfur": "Скрий цинабар и сяра",
   "rpo.dlyb.hidePlantOffsets": "Скрий случайните отмествания на растенията",
-  "rpo.dlyb.compass": "Компас",
-  "rpo.dlyb.sky": "Небе",
-  "rpo.dlyb.compass.hideCompassDirection": "Скриване на посоката на компаса",
-  "rpo.dlyb.sky.hideSky": "Скриване на небето",
-  "rpo.dlyb.spikeOffsets": "Отмествания на шипове",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Премахни случайните отмествания"
+  "rpo.dlyb.hideCompassDirection": "Компас",
+  "rpo.dlyb.hideSky": "Небе",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Скриване на посоката на компаса",
+  "rpo.dlyb.hideSky.hidehideSky": "Скриване на небето",
+  "rpo.dlyb.removeRandomOffsets": "Отмествания на шипове",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Премахни случайните отмествания"
 }

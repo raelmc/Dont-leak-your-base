@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Tudo",
   "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinábrio e enxofre",
   "rpo.dlyb.hidePlantOffsets": "Ocultar deslocamentos das plantas",
-  "rpo.dlyb.compass": "Bússola",
-  "rpo.dlyb.sky": "Céu",
-  "rpo.dlyb.compass.hideCompassDirection": "Ocultar direção da bússola",
-  "rpo.dlyb.sky.hideSky": "Ocultar céu",
-  "rpo.dlyb.spikeOffsets": "Deslocamentos dos espigões",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Remover deslocamentos aleatórios"
+  "rpo.dlyb.hideCompassDirection": "Bússola",
+  "rpo.dlyb.hideSky": "Céu",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Ocultar direção da bússola",
+  "rpo.dlyb.hideSky.hidehideSky": "Ocultar céu",
+  "rpo.dlyb.removeRandomOffsets": "Deslocamentos dos espigões",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Remover deslocamentos aleatórios"
 }

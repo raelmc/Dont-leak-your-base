@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Everything",
   "rpo.dlyb.hideCinnabarSulfur": "Hide Cinnabar and Sulfur",
   "rpo.dlyb.hidePlantOffsets": "Hide Plant Offsets",
-  "rpo.dlyb.compass": "Compass",
-  "rpo.dlyb.sky": "Sky",
-  "rpo.dlyb.compass.hideCompassDirection": "Hide Compass Direction",
-  "rpo.dlyb.sky.hideSky": "Hide Sky",
-  "rpo.dlyb.spikeOffsets": "Spike Offsets",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Remove Random Offsets"
+  "rpo.dlyb.hideCompassDirection": "hideCompassDirection",
+  "rpo.dlyb.hideSky": "hideSky",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Hide hideCompassDirection Direction",
+  "rpo.dlyb.hideSky.hidehideSky": "Hide hideSky",
+  "rpo.dlyb.removeRandomOffsets": "Spike Offsets",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Remove Random Offsets"
 }

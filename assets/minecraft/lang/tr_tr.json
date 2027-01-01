@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Her şey",
   "rpo.dlyb.hideCinnabarSulfur": "Zincifre ve kükürdü gizle",
   "rpo.dlyb.hidePlantOffsets": "Bitki kaymalarını gizle",
-  "rpo.dlyb.compass": "Pusula",
-  "rpo.dlyb.sky": "Gökyüzü",
-  "rpo.dlyb.compass.hideCompassDirection": "Pusula yönünü gizle",
-  "rpo.dlyb.sky.hideSky": "Gökyüzünü gizle",
-  "rpo.dlyb.spikeOffsets": "Sivri oluşumların kaymaları",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Rastgele kaymaları kaldır"
+  "rpo.dlyb.hideCompassDirection": "Pusula",
+  "rpo.dlyb.hideSky": "Gökyüzü",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Pusula yönünü gizle",
+  "rpo.dlyb.hideSky.hidehideSky": "Gökyüzünü gizle",
+  "rpo.dlyb.removeRandomOffsets": "Sivri oluşumların kaymaları",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Rastgele kaymaları kaldır"
 }

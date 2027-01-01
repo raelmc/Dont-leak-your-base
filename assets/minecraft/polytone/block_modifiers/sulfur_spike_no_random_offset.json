@@ -1,9 +1,0 @@
-{
-  "targets": [
-    {
-      "id": "minecraft:sulfur_spike",
-      "required": false
-    }
-  ],
-  "offset_type": "none"
-}

@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Todo",
   "rpo.dlyb.hideCinnabarSulfur": "Ocultar cinabrio y azufre",
   "rpo.dlyb.hidePlantOffsets": "Ocultar desplazamientos de plantas",
-  "rpo.dlyb.compass": "Brújula",
-  "rpo.dlyb.sky": "Cielo",
-  "rpo.dlyb.compass.hideCompassDirection": "Ocultar la dirección de la brújula",
-  "rpo.dlyb.sky.hideSky": "Ocultar el cielo",
-  "rpo.dlyb.spikeOffsets": "Desplazamientos de las estalagmitas",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Eliminar desplazamientos aleatorios"
+  "rpo.dlyb.hideCompassDirection": "Brújula",
+  "rpo.dlyb.hideSky": "Cielo",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Ocultar la dirección de la brújula",
+  "rpo.dlyb.hideSky.hidehideSky": "Ocultar el cielo",
+  "rpo.dlyb.removeRandomOffsets": "Desplazamientos de las estalagmitas",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Eliminar desplazamientos aleatorios"
 }

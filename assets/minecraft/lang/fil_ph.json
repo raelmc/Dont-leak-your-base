@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Lahat",
   "rpo.dlyb.hideCinnabarSulfur": "Itago ang cinnabar at sulfur",
   "rpo.dlyb.hidePlantOffsets": "Itago ang mga offset ng halaman",
-  "rpo.dlyb.compass": "Compass",
-  "rpo.dlyb.sky": "Langit",
-  "rpo.dlyb.compass.hideCompassDirection": "Itago ang direksyon ng compass",
-  "rpo.dlyb.sky.hideSky": "Itago ang langit",
-  "rpo.dlyb.spikeOffsets": "Mga Offset ng Spike",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Alisin ang mga Random na Offset"
+  "rpo.dlyb.hideCompassDirection": "hideCompassDirection",
+  "rpo.dlyb.hideSky": "Langit",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Itago ang direksyon ng hideCompassDirection",
+  "rpo.dlyb.hideSky.hidehideSky": "Itago ang langit",
+  "rpo.dlyb.removeRandomOffsets": "Mga Offset ng Spike",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Alisin ang mga Random na Offset"
 }

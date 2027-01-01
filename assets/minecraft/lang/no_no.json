@@ -11,11 +11,11 @@
   "rpo.dlyb.Preset.minimal": "Minimal",
   "rpo.dlyb.Preset.everything": "Alt",
   "rpo.dlyb.hideCinnabarSulfur": "Skjul sinober og svovel",
-  "rpo.dlyb.hidePlantOffsets": "Skjul planteforskyvninger",
-  "rpo.dlyb.compass": "Kompass",
-  "rpo.dlyb.sky": "Himmel",
-  "rpo.dlyb.compass.hideCompassDirection": "Skjul kompassretning",
-  "rpo.dlyb.sky.hideSky": "Skjul himmelen",
-  "rpo.dlyb.spikeOffsets": "Spissforskyvninger",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Fjern tilfeldige forskyvninger"
+  "rpo.dlyb.hidePlantOffsets": "Skjul planteforhideSkyvninger",
+  "rpo.dlyb.hideCompassDirection": "Kompass",
+  "rpo.dlyb.hideSky": "Himmel",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Skjul kompassretning",
+  "rpo.dlyb.hideSky.hidehideSky": "Skjul himmelen",
+  "rpo.dlyb.removeRandomOffsets": "SpissforhideSkyvninger",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Fjern tilfeldige forhideSkyvninger"
 }

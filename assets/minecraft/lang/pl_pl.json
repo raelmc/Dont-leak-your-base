@@ -12,10 +12,10 @@
   "rpo.dlyb.Preset.everything": "Wszystko",
   "rpo.dlyb.hideCinnabarSulfur": "Ukryj cynober i siarkę",
   "rpo.dlyb.hidePlantOffsets": "Ukryj przesunięcia roślin",
-  "rpo.dlyb.compass": "Kompas",
-  "rpo.dlyb.sky": "Niebo",
-  "rpo.dlyb.compass.hideCompassDirection": "Ukryj kierunek kompasu",
-  "rpo.dlyb.sky.hideSky": "Ukryj niebo",
-  "rpo.dlyb.spikeOffsets": "Przesunięcia skał",
-  "rpo.dlyb.spikeOffsets.removeRandomOffsets": "Usuń losowe przesunięcia"
+  "rpo.dlyb.hideCompassDirection": "Kompas",
+  "rpo.dlyb.hideSky": "Niebo",
+  "rpo.dlyb.hideCompassDirection.hidehideCompassDirectionDirection": "Ukryj kierunek kompasu",
+  "rpo.dlyb.hideSky.hidehideSky": "Ukryj niebo",
+  "rpo.dlyb.removeRandomOffsets": "Przesunięcia skał",
+  "rpo.dlyb.removeRandomOffsets.removeRandomOffsets": "Usuń losowe przesunięcia"
 }
