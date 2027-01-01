@@ -2,7 +2,7 @@
   "pack": {
     "description": "For DonutSMP, HugoSMP, etc. §6by @raelmc",
     "pack_format": 34,
-    "supported_formats": {"min_inclusive": 34, "max_inclusive": 64},
+    "supported_formats": {"min_inclusive": 34, "max_inclusive": 104},
     "min_format": [34, 0],
     "max_format": [104, 0]
   },
